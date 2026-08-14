@@ -273,3 +273,16 @@ For issues, questions, or suggestions, please open an issue on GitHub.
 ---
 
 Built with ❤️ using React and Tailwind CSS
+
+## Deployment
+
+See [DEPLOYMENT.md](./DEPLOYMENT.md) for instructions on deploying to Vercel.
+
+### Quick Deploy
+
+1. Create repository on GitHub
+2. Push code: `git push -u origin main`
+3. Go to [Vercel](https://vercel.com) and import the repository
+4. Deploy!
+
+For detailed instructions, see DEPLOYMENT.md
